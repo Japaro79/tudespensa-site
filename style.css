@@ -621,6 +621,12 @@ p {
   width: 100%;
   font-size: 0.9rem;
 }
+.footer .muted a {
+  color: inherit;
+}
+.footer .muted a:hover {
+  color: var(--text);
+}
 
 /* Legal page */
 .legal {
