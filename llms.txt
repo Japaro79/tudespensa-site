@@ -1,6 +1,6 @@
 # TuDespensa
 
-> TuDespensa es una app en español para llevar la despensa de casa y la lista de la compra, compartidas entre todos los móviles de la casa. Escaneas el código de barras al gastar un producto y la lista de la compra se completa sola, ordenada por supermercado y con avisos de alérgenos. Es gratis y sin anuncios. TuDespensa Pro (2,99 € al mes por casa) lee los tickets de la compra con IA para reponer la despensa con una foto.
+> TuDespensa es una app en español para llevar la despensa de casa y la lista de la compra, compartidas entre todos los móviles de la casa. Escaneas el código de barras al gastar un producto y la lista de la compra se completa sola, ordenada por supermercado y con avisos de alérgenos. Es gratis y sin anuncios. TuDespensa Pro (2,99 € al mes por casa) leerá los tickets de la compra con IA para reponer la despensa con una foto: llegará muy pronto a Google Play y ya se puede probar gratis con 2 tickets por casa.
 
 Disponible para Android en Google Play (https://play.google.com/store/apps/details?id=es.tudespensa.app); la versión para iPhone llegará más adelante. Contacto: support@tudespensa.es
 
