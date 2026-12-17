@@ -59,13 +59,14 @@
             "@type": "MobileApplication",
             "name": "TuDespensa",
             "operatingSystem": "Android",
+            "installUrl": "https://play.google.com/store/apps/details?id=es.tudespensa.app",
             "applicationCategory": "LifestyleApplication",
             "offers": {
               "@type": "Offer",
               "price": "0",
               "priceCurrency": "EUR"
             },
-            "softwareVersion": "0.13.1",
+            "softwareVersion": "0.15.0",
             "inLanguage": "es-ES",
             "description": "Despensa y lista de la compra compartidas entre los móviles de una casa. Escanea el código de barras al gastar y la lista se completa sola, ordenada por supermercado, con avisos de alérgenos.",
             "image": "https://tudespensa.es/img/despensa.webp",
@@ -145,7 +146,7 @@
                 "name": "¿En qué móviles funciona?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "TuDespensa llegará primero a Android y, más adelante, a iPhone."
+                  "text": "TuDespensa ya está disponible para Android en Google Play. La versión para iPhone llegará más adelante."
                 }
               },
               {
@@ -213,9 +214,9 @@
             <span aria-hidden="true">→</span>
           </a>
           <div class="hero-actions">
-            <p class="badge">Próximamente en Android y iPhone</p>
-            <p class="version">Versión 0.13.1</p>
-            <a class="beta-link" href="#beta">Prueba la beta de Android <span aria-hidden="true">→</span></a>
+            <a class="store-button" href="https://play.google.com/store/apps/details?id=es.tudespensa.app" rel="noopener">Descárgala en Google Play</a>
+            <p class="badge">Gratis y sin anuncios · iPhone, más adelante</p>
+            <p class="version">Versión 0.15.0</p>
           </div>
         </div>
         <figure class="phone phone-hero reveal">
@@ -511,59 +512,23 @@
       </section>
       <p class="to-top-wrap"><a class="to-top" href="#arriba" aria-label="Volver arriba" title="Volver arriba"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
 
-      <section class="beta" id="beta" aria-labelledby="beta-title">
+      <section class="beta" id="descargar" aria-labelledby="beta-title">
+        <span id="beta"></span>
         <div class="beta-card reveal">
-          <p class="beta-tag">Beta de Android</p>
-          <h2 id="beta-title">Pruébala antes que nadie</h2>
+          <p class="beta-tag">Ya en Google Play</p>
+          <h2 id="beta-title">Descarga TuDespensa</h2>
           <p class="beta-lead">
-            Antes de salir en Google Play, TuDespensa necesita casas que la usen unas semanas. Es
-            gratis, con todo lo del plan gratis y los 2 tickets de Pro para probar.
+            TuDespensa ya está disponible para Android en Google Play. Es gratis y sin anuncios, con
+            todo lo del plan gratis y 2 tickets de Pro para probar.
           </p>
-          <ol class="beta-steps">
-            <li>
-              <strong>Déjanos tu Gmail:</strong> el de la cuenta de Google que usas en Google Play
-              en tu móvil Android.
-            </li>
-            <li>
-              <strong>Te escribimos al abrir la beta</strong> con el enlace para apuntarte en Google
-              Play.
-            </li>
-            <li>
-              <strong>Instala TuDespensa desde Google Play</strong> y úsala al menos 14 días.
-              Cuéntanos qué falla en
-              <a href="mailto:support@tudespensa.es?subject=Beta%20de%20TuDespensa">support@tudespensa.es</a>.
-            </li>
-          </ol>
-          <form class="beta-form" id="beta-form" novalidate>
-            <label class="beta-label" for="beta-email">Tu Gmail</label>
-            <div class="beta-row">
-              <input
-                class="beta-input"
-                id="beta-email"
-                name="email"
-                type="email"
-                inputmode="email"
-                autocomplete="email"
-                placeholder="nombre@gmail.com"
-                required
-              />
-              <button class="beta-button" type="submit">Apuntarme</button>
-            </div>
-            <!-- Left empty by people; bots that fill every field are ignored. -->
-            <label class="beta-trap" for="beta-website" aria-hidden="true">Deja este campo vacío</label>
-            <input class="beta-trap" id="beta-website" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
-            <p class="beta-status" id="beta-status" role="status" aria-live="polite"></p>
-          </form>
-          <p class="beta-note">
-            <strong>No se borra nada:</strong> tu casa, tu despensa y tus listas se guardan en tu
-            cuenta. Cuando TuDespensa salga en Google Play te llegará como una actualización y lo
-            seguirás teniendo todo. Los tickets de Pro que uses en la beta cuentan como usados.
+          <p class="store-wrap">
+            <a class="store-button" href="https://play.google.com/store/apps/details?id=es.tudespensa.app" rel="noopener">Descárgala en Google Play</a>
           </p>
           <p class="beta-note">
-            Solo Android por ahora. Usamos tu correo solo para la beta y lo borramos cuando acabe, o
-            antes si nos lo pides en support@tudespensa.es.
-            <a href="privacidad.html#beta">Privacidad</a>.
+            <strong>¿Probaste la beta?</strong> No tienes que hacer nada: te llega como una
+            actualización y conservas tu casa, tu despensa y tus listas.
           </p>
+          <p class="beta-note">Solo Android por ahora. La versión para iPhone llegará más adelante.</p>
         </div>
       </section>
       <p class="to-top-wrap"><a class="to-top" href="#arriba" aria-label="Volver arriba" title="Volver arriba"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p>
@@ -637,7 +602,7 @@
           </details>
           <details class="reveal">
             <summary>¿En qué móviles funciona?</summary>
-            <p>TuDespensa llegará primero a Android y, más adelante, a iPhone.</p>
+            <p>TuDespensa ya está disponible para Android en <a href="https://play.google.com/store/apps/details?id=es.tudespensa.app" rel="noopener">Google Play</a>. La versión para iPhone llegará más adelante.</p>
           </details>
           <details class="reveal">
             <summary>¿En qué idiomas está?</summary>
@@ -794,63 +759,6 @@
           if (e.key === 'Escape' && menu.classList.contains('open')) {
             setOpen(false);
             toggle.focus();
-          }
-        });
-      })();
-    </script>
-    <script>
-      // Android beta sign-up: stores the Gmail address through the join_beta database function.
-      // The publishable key is public by design (the app ships it too); the function only accepts
-      // Gmail addresses and nobody can read the list through the API.
-      (() => {
-        const form = document.getElementById('beta-form');
-        if (!form) return;
-        const input = form.elements.email;
-        const status = document.getElementById('beta-status');
-        const button = form.querySelector('button');
-        const gmail = /^[a-z0-9]+(\.[a-z0-9]+)*(\+[a-z0-9._-]+)?@(gmail|googlemail)\.com$/;
-        const show = (text, kind) => {
-          status.textContent = text;
-          status.dataset.kind = kind;
-        };
-        form.addEventListener('submit', async (event) => {
-          event.preventDefault();
-          if (form.elements.website.value) return;
-          const email = input.value.trim().toLowerCase();
-          if (!gmail.test(email)) {
-            show('Escribe una dirección de Gmail (termina en @gmail.com).', 'error');
-            input.focus();
-            return;
-          }
-          button.disabled = true;
-          show('Enviando…', 'info');
-          try {
-            const res = await fetch('https://cadbdeznbzfvevyyatth.supabase.co/rest/v1/rpc/join_beta', {
-              method: 'POST',
-              headers: {
-                'Content-Type': 'application/json',
-                apikey: 'sb_publishable_wEY193BDJuXMzSMkqlM8IA__k2l-jOw',
-              },
-              body: JSON.stringify({ p_email: email }),
-            });
-            if (res.ok) {
-              form.reset();
-              show('¡Apuntado! Te escribiremos a ' + email + ' cuando abra la beta.', 'ok');
-            } else {
-              const body = await res.json().catch(() => ({}));
-              show(
-                body.hint === 'beta_full'
-                  ? 'La beta está completa. ¡Gracias por el interés!'
-                  : body.hint === 'invalid_email'
-                    ? 'Escribe una dirección de Gmail (termina en @gmail.com).'
-                    : 'No se ha podido apuntar. Prueba otra vez en un rato.',
-                'error',
-              );
-            }
-          } catch {
-            show('No hay conexión. Prueba otra vez en un rato.', 'error');
-          } finally {
-            button.disabled = false;
           }
         });
       })();
